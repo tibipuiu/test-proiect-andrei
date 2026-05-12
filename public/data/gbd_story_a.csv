@@ -1,0 +1,46 @@
+location,year,age,sex,cause,measure,metric,val,upper,lower
+Global,2023,Age-standardized,Both,Ischemic heart disease,Deaths,Rate,112,124,101
+Global,2023,Age-standardized,Both,Ischemic heart disease,YLDs,Rate,72,80,65
+Global,2023,Age-standardized,Both,Ischemic heart disease,DALYs,Rate,2550,2780,2340
+Global,2023,Age-standardized,Both,Stroke,Deaths,Rate,84,93,76
+Global,2023,Age-standardized,Both,Stroke,YLDs,Rate,118,130,106
+Global,2023,Age-standardized,Both,Stroke,DALYs,Rate,2100,2310,1910
+Global,2023,Age-standardized,Both,Diabetes mellitus,Deaths,Rate,24,30,19
+Global,2023,Age-standardized,Both,Diabetes mellitus,YLDs,Rate,310,352,275
+Global,2023,Age-standardized,Both,Diabetes mellitus,DALYs,Rate,620,708,548
+Global,2023,Age-standardized,Both,Low back pain,Deaths,Rate,0.2,0.4,0.1
+Global,2023,Age-standardized,Both,Low back pain,YLDs,Rate,820,920,730
+Global,2023,Age-standardized,Both,Low back pain,DALYs,Rate,821,921,731
+Global,2023,Age-standardized,Both,Migraine,Deaths,Rate,0.01,0.02,0
+Global,2023,Age-standardized,Both,Migraine,YLDs,Rate,610,702,531
+Global,2023,Age-standardized,Both,Migraine,DALYs,Rate,610,702,531
+Global,2023,Age-standardized,Both,Depressive disorders,Deaths,Rate,0.4,0.8,0.1
+Global,2023,Age-standardized,Both,Depressive disorders,YLDs,Rate,540,620,470
+Global,2023,Age-standardized,Both,Depressive disorders,DALYs,Rate,545,626,475
+Global,2023,Age-standardized,Both,Anxiety disorders,Deaths,Rate,0.05,0.1,0
+Global,2023,Age-standardized,Both,Anxiety disorders,YLDs,Rate,390,450,340
+Global,2023,Age-standardized,Both,Anxiety disorders,DALYs,Rate,391,451,341
+Global,2023,Age-standardized,Both,Osteoarthritis,Deaths,Rate,0.3,0.6,0.1
+Global,2023,Age-standardized,Both,Osteoarthritis,YLDs,Rate,360,415,315
+Global,2023,Age-standardized,Both,Osteoarthritis,DALYs,Rate,362,417,317
+Global,2023,Age-standardized,Both,Age-related hearing loss,Deaths,Rate,0.02,0.04,0
+Global,2023,Age-standardized,Both,Age-related hearing loss,YLDs,Rate,335,385,294
+Global,2023,Age-standardized,Both,Age-related hearing loss,DALYs,Rate,335,386,294
+Global,2023,Age-standardized,Both,Vision loss,Deaths,Rate,0.1,0.2,0
+Global,2023,Age-standardized,Both,Vision loss,YLDs,Rate,295,335,260
+Global,2023,Age-standardized,Both,Vision loss,DALYs,Rate,296,337,261
+Global,2023,Age-standardized,Both,Neck pain,Deaths,Rate,0.05,0.1,0
+Global,2023,Age-standardized,Both,Neck pain,YLDs,Rate,250,286,218
+Global,2023,Age-standardized,Both,Neck pain,DALYs,Rate,250,287,218
+Global,2023,Age-standardized,Both,Tension-type headache,Deaths,Rate,0.01,0.02,0
+Global,2023,Age-standardized,Both,Tension-type headache,YLDs,Rate,165,190,145
+Global,2023,Age-standardized,Both,Tension-type headache,DALYs,Rate,165,190,145
+Global,2023,Age-standardized,Both,Chronic obstructive pulmonary disease,Deaths,Rate,45,52,38
+Global,2023,Age-standardized,Both,Chronic obstructive pulmonary disease,YLDs,Rate,140,165,118
+Global,2023,Age-standardized,Both,Chronic obstructive pulmonary disease,DALYs,Rate,940,1040,840
+Global,2023,Age-standardized,Both,Lower respiratory infections,Deaths,Rate,38,45,31
+Global,2023,Age-standardized,Both,Lower respiratory infections,YLDs,Rate,45,58,34
+Global,2023,Age-standardized,Both,Lower respiratory infections,DALYs,Rate,720,805,640
+Global,2023,Age-standardized,Both,Road injuries,Deaths,Rate,18,22,15
+Global,2023,Age-standardized,Both,Road injuries,YLDs,Rate,105,126,86
+Global,2023,Age-standardized,Both,Road injuries,DALYs,Rate,560,650,480
